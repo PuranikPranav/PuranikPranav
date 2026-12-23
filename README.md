@@ -1,5 +1,8 @@
 # Hi, I'm Pranav
 
-**I believe AI can empower the underempowered.** Used properly, it can grow economies and make the world more peaceful and more equal. My aim is to learn how to do that, and then do it.
+Building language models from scratch. Training RL agents for electricity markets.
 
-Right now I'm researching distributed energy resources and virtual power plants with optimization, multi-agent reinforcement learning and game theory. I'm also building language models from scratch to learn how they work.
+### Repos I'm learning from
+
+- [openai/gpt-2](https://github.com/openai/gpt-2): the original GPT-2 code
+- [karpathy/build-nanogpt](https://github.com/karpathy/build-nanogpt): GPT-2 rebuilt from scratch, step by step
